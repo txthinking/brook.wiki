@@ -1,22 +1,17 @@
 QR Data Formart:
 ```
-brook://urlencode(SERVER PASSWORD)
-brook://urlencode(SERVER PASSWORD MUSIC)
+brook://urlencode(MODE SERVER PASSWORD)
+brook://urlencode(MODE SERVER PASSWORD MUSIC)
 ```
 > urlencode() is a virtual RFC3986 function that means encoding string which in the parentheses
 
+MODE: `default` or `stream`
+
 e.g.
+* Mode: default
 * Server: `1.2.3.4:443`
 * Password: `password`
 * Music: No music
 
 QR data is:
-`brook://1.2.3.4%3A443%20password`
-
-e.g.
-* Server: `1.2.3.4:443`
-* Password: `password`
-* Music: `http://domain.com/uri`
-
-QR data is:
-`brook://1.2.3.4%3A443%20password%20http%3A%2F%2Fdomain.com%2Furi`
+`brook://default%3A1.2.3.4%3A443%20password`
