@@ -1,5 +1,6 @@
 ### First of all
 
+* Windows version >= 7
 * Don't run any other proxy tool
 * Don't change proxy setting manually
 * Windows must has `Internet Explorer` installed (Installed by default)
