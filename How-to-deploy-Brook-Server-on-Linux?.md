@@ -13,7 +13,7 @@
     * **Don't forget to allow UDP port, otherwise Brook Android Client will not work at all.**
 * Stop brook: press `Control + C`
 
-### Run as daemon
+### Run in background
 
 * Start and run in background `$ nohup ./brook server -l :9999 -p password &`
     * If your linux enabled soft firewall, ensure it allowed both TCP/UDP 9999 port.
