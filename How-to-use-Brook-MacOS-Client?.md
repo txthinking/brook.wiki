@@ -1,5 +1,6 @@
 ### First of all
 
+* MacOS version >= 10.12
 * Don't run any other proxy tool
 * Don't change proxy setting manually
 
