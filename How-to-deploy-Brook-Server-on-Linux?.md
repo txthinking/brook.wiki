@@ -1,6 +1,6 @@
 ### First of all
 
-1. You must have a Linux (VPS or machine). [What is Linux VPS?](https://www.google.com/search?q=-baidu%20-baidu+linux+vps)
+1. You must have a Linux (VPS or machine). [What is Linux VPS?](https://www.google.com/search?q=-baidu%20linux+vps)
 1. Ensure you can ssh into your Linux. [What is SSH?](https://en.wikipedia.org/wiki/Secure_Shell)
 1. SSH into your Linux.
 1. Download `brook`: `$ wget [Brook Server for Linux]` (The file link can be found [here](https://github.com/txthinking/brook#download))
