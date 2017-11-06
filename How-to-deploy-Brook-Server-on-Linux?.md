@@ -7,7 +7,8 @@
 1. Make brook executable: `$ chmod +x brook`
 
 ### Run brook
-* Start brook: `$ ./brook server -l :9999 -p password`(This will listen on TCP/UDP port 9999, your can choose other port)
+* Start brook: `$ ./brook server -l :9999 -p password`
+    * This will listen on TCP/UDP port 9999, your can choose other port
     * If your linux enabled soft firewall, ensure it allowed both TCP/UDP 9999 port.
     * If your linux has hard firewall, ensure it allowed both TCP/UDP 9999 port.
     * **Don't forget to allow UDP port, otherwise Brook Android Client will not work at all.**
