@@ -1,6 +1,7 @@
 ### First of all
 
 * You must have an non-China apple id
+* Quit any other Proxy/VPN softwares
 
 ### Run Brook iOS Client
 
