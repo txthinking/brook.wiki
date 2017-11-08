@@ -5,7 +5,9 @@
 * Don't change proxy setting manually
 * Windows must has `Internet Explorer` installed (Installed by default)
 * Let Chrome or Firefox or other modern browser be your default browser
-* Uninstall all antivirus softwares
+* Uninstall all antivirus softwares (Optional)
+    * If something wrong, please do this
+    * If you are in China, strongly recommend do this
 
 ### Run Brook Windows Client
 
