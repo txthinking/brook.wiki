@@ -10,3 +10,5 @@
 1. Tap Start button
     * This step will ask you VPN permission, tap `Allow`
 1. Finished
+
+> Note: In Brook Android Client, all DNS queries are passed through the server now.
