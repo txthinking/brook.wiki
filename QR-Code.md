@@ -1,7 +1,6 @@
 QR Data Formart:
 ```
 brook://urlencode(MODE SERVER PASSWORD)
-brook://urlencode(MODE SERVER PASSWORD)
 ```
 > urlencode() is a virtual RFC3986 function that means encoding string which in the parentheses
 
