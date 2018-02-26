@@ -7,7 +7,7 @@ brook://urlencode(MODE SERVER PASSWORD)
 
 MODE: `default` or `stream`
 
-e.g.
+Example
 * Mode: `default`
 * Server: `1.2.3.4:5`
 * Password: `password`
