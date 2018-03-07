@@ -6,7 +6,7 @@
 
 ### Run Brook MacOS Client
 
-1. Download `Brook.dmg` for MacOS (The link can be found [here](https://github.com/txthinking/brook#download))
+1. Download `Brook.dmg` (The link can be found [here](https://github.com/txthinking/brook#download))
 1. Double click `Brook.dmg`, drag `Brook.app` into `Applications` folder
 1. Open `Brook` from launchpad. A key icon will appear in system bar at the same time
     * If MacOS prompts it is from an unidentified developer, then go System Preferences -> Security & Privacy, click Open Anyway
