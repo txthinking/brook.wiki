@@ -9,7 +9,7 @@
 
 ### Run Brook Windows Client
 
-1. Download `Brook.Setup.exe` for MacOS (The link can be found [here](https://github.com/txthinking/brook#download))
+1. Download `Brook.Setup.exe` (The link can be found [here](https://github.com/txthinking/brook#download))
 1. Double click `Brook.Setup.exe`
 1. Open `Brook` from desktop. A key icon will appear in system bar at the same time
 1. On setting window, choose correct `Type`; type your `Server` address; type your `Password`. Click `SAVE`
