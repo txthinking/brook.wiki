@@ -26,9 +26,6 @@ sudo ip route add local 0.0.0.0/0 dev lo table 100
 ```
 sudo iptables -t mangle -F
 sudo iptables -t mangle -X
-sudo iptables -P INPUT ACCEPT
-sudo iptables -P FORWARD ACCEPT
-sudo iptables -P OUTPUT ACCEPT
 
 sudo iptables -t mangle -A PREROUTING -d 0.0.0.0/8 -j RETURN
 sudo iptables -t mangle -A PREROUTING -d 10.0.0.0/8 -j RETURN
