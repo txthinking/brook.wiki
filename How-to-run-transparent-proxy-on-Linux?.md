@@ -55,7 +55,7 @@ sudo iptables -t mangle -A PREROUTING -p udp -j TPROXY --tproxy-mark 0x1/0x1 --o
 #### Run brook
 
 ```
-brook tproxy -l :1080 -s BROOK_SERVER_ADDRESS -p PASSWORD
+sudo brook tproxy -l :1080 -s BROOK_SERVER_ADDRESS -p PASSWORD
 ```
 
 > Replace BROOK_SERVER_IP, BROOK_SERVER_ADDRESS, PASSWORD with yours
