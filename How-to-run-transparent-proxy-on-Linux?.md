@@ -43,7 +43,7 @@ sudo iptables -t mangle -A PREROUTING -p udp -m socket -j MARK --set-mark 1
 sudo iptables -t mangle -A PREROUTING -p udp -j TPROXY --tproxy-mark 0x1/0x1 --on-port 1080
 ```
 
-#### Run brook
+#### 4. Run brook
 
 ```
 sudo brook tproxy -l :1080 -s BROOK_SERVER_ADDRESS -p PASSWORD
@@ -55,3 +55,5 @@ sudo brook tproxy -l :1080 -s BROOK_SERVER_ADDRESS -p PASSWORD
 
 * Set the gateway to your Linux box IP
 * Set the DNS server to 8.8.8.8(or any other working DNS server)
+
+> Note: UDP is experimental
