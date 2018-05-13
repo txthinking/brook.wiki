@@ -31,4 +31,5 @@ Mode:
 
 <br/>
 
-> As you see, the format of any list content is simple. Reference: https://github.com/txthinking/pac
+> As you see, the format of any list content is simple<br/>
+> Reference: https://github.com/txthinking/pac
