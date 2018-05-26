@@ -55,5 +55,3 @@ sudo brook tproxy -l :1080 -s BROOK_SERVER_ADDRESS -p PASSWORD
 
 * Set the gateway to your Linux box IP
 * Set the DNS server to 8.8.8.8(or any other working DNS server)
-
-> Note: UDP is experimental
