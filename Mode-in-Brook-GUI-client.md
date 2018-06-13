@@ -13,9 +13,12 @@
     If request domain is in `the domain list url you entered` or request IP is in `the CIDR list url you entered`, then it will go through the proxy. Otherwise, it will be connected directly.
 
 * `PAC`
-    * Set with your own PAC URL, you control the rules.
+    
+    Set with your own PAC URL, you control the rules.
+
 * `Manual`
-    * Brook client just turns on proxy and does not change system proxy.
+    
+    Brook client just turns on proxy and does not change system proxy.
 
 ### iOS GUI client
 
