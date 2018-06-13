@@ -1,43 +1,55 @@
 ### MacOS/Windows GUI client
 
 * `Global`
+    
+    All your requests will go through the proxy.
+
 * `White List`
-    * Domain list URL like this: `https://www.txthinking.com/pac/white.list`
-    * CIDR list URL like this: `https://www.txthinking.com/pac/white_cidr.list`
+    
+    If request domain is in `the domain list url you entered` or request IP is in `the CIDR list url you entered`, then it will be connected directly. Otherwise, it will go through the proxy.
+
 * `Black List`
-    * Domain list URL like this: `https://www.txthinking.com/pac/black.list`
-    * CIDR list URL like this: `https://www.txthinking.com/pac/black_cidr.list`
+
+    If request domain is in `the domain list url you entered` or request IP is in `the CIDR list url you entered`, then it will go through the proxy. Otherwise, it will be connected directly.
+
 * `PAC`
-    * Set with your own PAC URL
+    * Set with your own PAC URL, you control the rules.
 * `Manual`
-    * Brook client does not change system proxy
+    * Brook client just turns on proxy and does not change system proxy.
 
 ### iOS GUI client
 
 * `Global`
+    
+    All your request will go through the proxy.
+
 * `White List`
-    * Use built-in domain list URL: `https://www.txthinking.com/pac/white.list`
-    * Use built-in CIDR list URL: `https://www.txthinking.com/pac/white_cidr.list`
+    
+    If request domain is in `the domain list url you entered` or request IP is in `the CIDR list url you entered`, then it will be connected directly. Otherwise, it will go through the proxy.
+
 * `Black List`
-    * Use built-in domain list URL: `https://www.txthinking.com/pac/black.list`
-    * Use built-in CIDR list URL: `https://www.txthinking.com/pac/black_cidr.list`
+
+    If request domain is in `the domain list url you entered` or request IP is in `the CIDR list url you entered`, then it will go through the proxy. Otherwise, it will be connected directly.
 
 > URL can't be changed for now
 
 ### Android GUI client
 
 * `Global`
+
+    All your request will go through the proxy.
+
 * `White List`
-    * Use built-in CIDR list URL: `https://www.txthinking.com/pac/white_cidr.list`
-    * Use built-in app list URL: `https://www.txthinking.com/pac/white_app.list`
+
+    If request IP is in `the CIDR list url you entered` or app is in `the app list url you entered`, then it will be connected directly. Otherwise, it will go through the proxy.
+
 * `Black List`
-    * Use built-in CIDR list URL: `https://www.txthinking.com/pac/black_cidr.list`
-    * Use built-in app list URL: `https://www.txthinking.com/pac/black_app.list`
+    
+    If request IP is in `the CIDR list url you entered` or app is in `the app list url you entered`, then it will go through the proxy. Otherwise, it will be connected directly.
 
 > Use 8.8.8.8 for all dns queries<br/>
 > URL can't be changed for now
 
-<br/>
+---
 
-> As you see, the format of any list content is simple<br/>
-> Reference: https://github.com/txthinking/pac
+Here a some domain/CIDR/app list you can use https://github.com/txthinking/pac
