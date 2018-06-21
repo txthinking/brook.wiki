@@ -51,7 +51,6 @@
     If request IP is in `the CIDR list url you entered` or app is in `the app list url you entered`, then it will go through the proxy. Otherwise, it will be connected directly.
 
 > Use 8.8.8.8 for all dns queries<br/>
-> URL can't be changed for now
 
 ---
 
