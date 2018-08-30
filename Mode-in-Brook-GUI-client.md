@@ -20,6 +20,8 @@
     
     Brook client just turns on proxy and does not change system proxy.
 
+> Open drawer and tap version 16 times to open mode page.<br/>
+
 ### iOS GUI client
 
 * `Global`
