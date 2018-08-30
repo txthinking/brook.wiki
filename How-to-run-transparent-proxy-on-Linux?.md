@@ -3,7 +3,7 @@ Brook transparent proxy based on [Linux tproxy](https://www.kernel.org/doc/Docum
 ### First of all
 
 1. You already have a Brook server, `$ brook server...`
-2. You have a Linux box
+2. You have a Linux box, usually used for linux routers
 
 ### On Linux box:
 
