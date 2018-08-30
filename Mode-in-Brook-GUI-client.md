@@ -50,6 +50,7 @@
     
     If request IP is in `the CIDR list url you entered` or app is in `the app list url you entered`, then it will go through the proxy. Otherwise, it will be connected directly.
 
+> Open drawer and tap version 16 times to open mode page<br/>
 > Use 8.8.8.8 for all dns queries<br/>
 
 ---
