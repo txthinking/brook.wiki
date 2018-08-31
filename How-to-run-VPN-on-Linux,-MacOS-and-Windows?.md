@@ -10,7 +10,8 @@ $ sudo brook vpn -l 127.0.0.1:1080 -s server_address:port -p password
 
 ### Windows
 
-1. Download and install [TAP-windows](https://swupdate.openvpn.org/community/releases/tap-windows-9.21.2.exe)[a], and restart your computer.
+0. Windows Settings -> Time & Language -> Region & Language -> Additional date, time & regional settings -> Change location -> Administrative -> Change system locale -> UTF-8 -> OK. Restart your computer.
+1. Download and install [TAP-windows](https://swupdate.openvpn.org/community/releases/tap-windows-9.21.2.exe)[a]. Restart your computer.
 2. Run CMD as administrator
 3. Run brook
    ```
