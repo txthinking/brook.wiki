@@ -1,5 +1,5 @@
 | Command/Client | Remark | Support IPv4 | Support IPv6 |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | $ brook server | CLI | Yes | Yes |
 | $ brook servers | CLI | Yes | Yes |
 | $ brook client | CLI | Yes | Yes |
