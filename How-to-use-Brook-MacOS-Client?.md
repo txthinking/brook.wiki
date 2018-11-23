@@ -12,6 +12,4 @@
     * If MacOS prompts it is from an unidentified developer, then go System Preferences -> Security & Privacy, click Open Anyway
 1. On setting window, choose correct `Type`; type your `Server` address; type your `Password`. Click `SAVE`
     * Click the system tray icon -> `Setting`, can open setting window again
-1. Click the system tray icon -> `Toggle`
-    * This will start or stop Brook
-1. Finished
+1. Click the system tray icon -> `Start`
