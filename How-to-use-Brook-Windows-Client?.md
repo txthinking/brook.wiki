@@ -14,6 +14,4 @@
 1. Open `Brook` from desktop. A key icon will appear in system bar at the same time
 1. On setting window, choose correct `Type`; type your `Server` address; type your `Password`. Click `SAVE`
     * Click the system tray icon -> `Setting`, can open setting window again
-1. Click the system tray icon -> `Toggle`
-    * This will start or stop Brook
-1. Finished. Please love to use Chrome/Firefox browser
+1. Click the system tray icon -> `Start`
