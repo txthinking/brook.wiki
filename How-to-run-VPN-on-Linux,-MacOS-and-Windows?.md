@@ -15,7 +15,7 @@ $ sudo brook vpn -l 127.0.0.1:1080 -s server_address:port -p password
 3. Run brook
    ```
    > cd path\to\brook
-   > brook vpn -l 127.0.0.1:1080 -s server_address:port -p password --defaultGateway your_default_gateway
+   > brook vpn -l 127.0.0.1:1080 -s server_address:port -p password
    ```
 > If you want to use it to play games. You must make sure your network to server is stable.<br/>
 > Windows OS in some countries, it will block connections randomly. Just install US Version Windows OS and disable firewall, privacy options, location, etc.
