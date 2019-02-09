@@ -1,4 +1,4 @@
-QR Data Formart:
+Brook Link:
 ```
 brook://urlencode(SERVER PASSWORD)
 ```
@@ -9,5 +9,5 @@ Example
 * Server: `1.2.3.4:5`
 * Password: `password`
 
-QR data is:
+QR data:
 `brook://1.2.3.4%3A5%20password`
