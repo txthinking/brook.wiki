@@ -6,9 +6,6 @@
 | $ brook tunnel | CLI | Yes | Yes |
 | $ brook tproxy | CLI | Yes | Unknown |
 | $ brook vpn | CLI | Yes | Unknown |
-| $ brook streamserver | CLI | Yes | Yes |
-| $ brook streamservers | CLI | Yes | Yes |
-| $ brook streamclient | CLI | Yes | Yes |
 | $ brook ssserver | CLI | Yes | Yes |
 | $ brook ssservers | CLI | Yes | Yes |
 | $ brook ssclient | CLI | Yes | Yes |
