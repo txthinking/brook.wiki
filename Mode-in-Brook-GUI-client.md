@@ -59,4 +59,4 @@
 
 ---
 
-Here a some domain/CIDR/app list you can use https://github.com/txthinking/pac
+Here a some domain/CIDR list you can use https://github.com/txthinking/pac
