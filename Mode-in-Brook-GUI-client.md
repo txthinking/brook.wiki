@@ -1,7 +1,8 @@
 ### MacOS/Windows GUI client
 
-* socks5://127.0.0.1:1080 is created by default
 * [white.pac](https://github.com/txthinking/blackwhite) is used by default
+
+> `socks5://127.0.0.1:1080` is created by default
 
 ### iOS GUI client
 
@@ -23,6 +24,7 @@
 
     * Can work with [mitmproxy](https://github.com/mitmproxy/mitmproxy)
 
+> `socks5://127.0.0.1:1090` is created by default<br/>
 > Open drawer and tap version 16 times to open mode page<br/>
 > List: https://github.com/txthinking/blackwhite
 
