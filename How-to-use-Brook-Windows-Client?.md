@@ -1,6 +1,6 @@
 ### First of all
 
-* Windows version >= 7
+* Upgrade your Windows to the latest version
 * Don't run any other proxy tool
 * Don't change proxy setting manually
 * Uninstall all antivirus softwares (Optional)
@@ -9,9 +9,6 @@
 
 ### Run Brook Windows Client
 
-1. Download `Brook.Setup.exe` (The link can be found [here](https://github.com/txthinking/brook#download))
-1. Double click `Brook.Setup.exe`
-1. Open `Brook` from desktop. A key icon will appear in system bar at the same time
-1. On setting window, choose correct `Type`; type your `Server` address; type your `Password`. Click `SAVE`
-    * Click the system tray icon -> `Setting`, can open setting window again
-1. Click the system tray icon -> `Start`
+1. Download `Brook.exe` (The link can be found [here](https://github.com/txthinking/brook#download))
+1. Double click `Brook.exe`
+1. Open `Brook` from desktop
