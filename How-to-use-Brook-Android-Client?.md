@@ -2,7 +2,7 @@
 
 * Quit any other Proxy/VPN softwares
 
-### Run Brook iOS Client
+### Run Brook Android Client
 
 1. Download and install Brook for Android (The link can be found [here](https://github.com/txthinking/brook#download))
 1. Open Brook
