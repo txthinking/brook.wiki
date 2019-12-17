@@ -2,7 +2,7 @@
 
 1. You already have a Brook server, $ brook server...
 
-### Linux/MacOS
+### Linux/macOS
 
 ```
 $ sudo brook vpn -l 127.0.0.1:1080 -s server_address:port -p password
