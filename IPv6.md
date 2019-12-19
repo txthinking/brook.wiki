@@ -13,7 +13,7 @@
 | $ brook relay | CLI | Yes | Yes |
 | $ brook relays | CLI | Yes | Yes |
 | $ brook socks5tohttp | CLI | Yes | Yes |
-| MacOS Client | GUI | Yes | Unknown |
-| Windows Client | GUI | Yes | Unknown |
-| iOS Client | GUI | Yes | Unknown |
-| Android Client | GUI | Yes | Unknown |
+| MacOS Client | GUI | Yes | Yes |
+| Windows Client | GUI | Yes | Yes |
+| iOS Client | GUI | Yes | Yes |
+| Android Client | GUI | Yes | No |
