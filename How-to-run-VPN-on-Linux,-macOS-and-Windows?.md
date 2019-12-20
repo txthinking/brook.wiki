@@ -8,6 +8,8 @@
 $ sudo brook vpn -l 127.0.0.1:1080 -s server_address:port -p password
 ```
 
+Must exit it by `Ctrl+C`
+
 ### Windows
 
 1. Download and install [TAP-windows](https://swupdate.openvpn.org/community/releases/tap-windows-9.21.2.exe)[a]. Restart your computer.
@@ -16,6 +18,9 @@ $ sudo brook vpn -l 127.0.0.1:1080 -s server_address:port -p password
    ```
    > brook vpn -l 127.0.0.1:1080 -s server_address:port -p password
    ```
+
+Must exit it by `Ctrl+C`
+
 > If you want to use it to play games. You must make sure your network to server is stable.<br/>
 > Windows OS in some countries, it will block connections randomly. Just install US Version Windows OS and disable firewall, privacy options, location, etc.
 
