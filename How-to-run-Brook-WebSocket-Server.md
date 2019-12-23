@@ -5,6 +5,8 @@
     * If you have firewall, ensure it allowed TCP 9999 port.
 * Stop brook: press `Control + C`
 
+Don't worry, every thing is **encrypted** even if use ws://
+
 ### Run brook wsserver with TLS
 
 Make sure your domain name has been successfully resolved, 80 and 443 are open, brook will automatically issue certificate for you
