@@ -5,7 +5,7 @@
     * If you have firewall, ensure it allowed TCP 9999 port.
 * Stop brook: press `Control + C`
 
-Don't worry, every thing is **encrypted** even if use ws://
+Don't worry, your data is **encrypted** even if use ws://
 
 ### Run brook wsserver with TLS
 
