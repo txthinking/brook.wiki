@@ -7,46 +7,54 @@ Brook transparent proxy based on [Linux tproxy](https://www.kernel.org/doc/Docum
 
 ### On Linux box:
 
-#### 1. Enable forward
+
+#### 1. Route table
 
 ```
-sudo sysctl -w net.ipv4.ip_forward=1
-sudo sysctl -w net.ipv6.conf.all.forwarding=1
+ip rule add fwmark 1 lookup 100
+ip route add local 0.0.0.0/0 dev lo table 100
 ```
 
-#### 2. Route table
+#### 2. Enable forward
 
 ```
-sudo ip rule add fwmark 1 lookup 100
-sudo ip route add local 0.0.0.0/0 dev lo table 100
+echo 1 > /proc/sys/net/ipv4/ip_forward
+echo 1 > /proc/sys/net/ipv6/conf/all/forwarding
 ```
 
-#### 3. iptables
+#### 3 Load mod
 
 ```
-sudo iptables -t mangle -F
-sudo iptables -t mangle -X
-
-sudo iptables -t mangle -A PREROUTING -d 0.0.0.0/8 -j RETURN
-sudo iptables -t mangle -A PREROUTING -d 10.0.0.0/8 -j RETURN
-sudo iptables -t mangle -A PREROUTING -d 127.0.0.0/8 -j RETURN
-sudo iptables -t mangle -A PREROUTING -d 169.254.0.0/16 -j RETURN
-sudo iptables -t mangle -A PREROUTING -d 172.16.0.0/12 -j RETURN
-sudo iptables -t mangle -A PREROUTING -d 192.168.0.0/16 -j RETURN
-sudo iptables -t mangle -A PREROUTING -d 224.0.0.0/4 -j RETURN
-sudo iptables -t mangle -A PREROUTING -d 240.0.0.0/4 -j RETURN
-sudo iptables -t mangle -A PREROUTING -d BROOK_SERVER_IP -j RETURN
-
-sudo iptables -t mangle -A PREROUTING -p tcp -m socket -j MARK --set-mark 1
-sudo iptables -t mangle -A PREROUTING -p tcp -j TPROXY --tproxy-mark 0x1/0x1 --on-port 1080
-sudo iptables -t mangle -A PREROUTING -p udp -m socket -j MARK --set-mark 1
-sudo iptables -t mangle -A PREROUTING -p udp -j TPROXY --tproxy-mark 0x1/0x1 --on-port 1080
+modprobe xt_socket
+modprobe xt_TPROXY
 ```
 
-#### 4. Run brook
+#### 4. iptables
 
 ```
-sudo brook tproxy -l :1080 -s BROOK_SERVER_ADDRESS -p PASSWORD
+iptables -t mangle -F
+iptables -t mangle -X
+
+iptables -t mangle -A PREROUTING -d 0.0.0.0/8 -j RETURN
+iptables -t mangle -A PREROUTING -d 10.0.0.0/8 -j RETURN
+iptables -t mangle -A PREROUTING -d 127.0.0.0/8 -j RETURN
+iptables -t mangle -A PREROUTING -d 169.254.0.0/16 -j RETURN
+iptables -t mangle -A PREROUTING -d 172.16.0.0/12 -j RETURN
+iptables -t mangle -A PREROUTING -d 192.168.0.0/16 -j RETURN
+iptables -t mangle -A PREROUTING -d 224.0.0.0/4 -j RETURN
+iptables -t mangle -A PREROUTING -d 240.0.0.0/4 -j RETURN
+iptables -t mangle -A PREROUTING -d BROOK_SERVER_IP -j RETURN
+
+iptables -t mangle -A PREROUTING -p tcp -m socket -j MARK --set-mark 1
+iptables -t mangle -A PREROUTING -p tcp -j TPROXY --tproxy-mark 0x1/0x1 --on-port 1080
+iptables -t mangle -A PREROUTING -p udp -m socket -j MARK --set-mark 1
+iptables -t mangle -A PREROUTING -p udp -j TPROXY --tproxy-mark 0x1/0x1 --on-port 1080
+```
+
+#### 5. Run brook
+
+```
+brook tproxy -l :1080 -s BROOK_SERVER_ADDRESS -p PASSWORD
 ```
 
 > Replace BROOK_SERVER_IP, BROOK_SERVER_ADDRESS, PASSWORD with yours
