@@ -2,7 +2,7 @@
 
 ```
 # start
-$ nohup brook ...
+$ nohup brook ... &
 
 # stop
 $ killall brook
