@@ -1,7 +1,3 @@
-### How to enable Mode page
-
-Open drawer and tap version 16 times to open mode page
-
 ### Mode
 
 * `Global`
