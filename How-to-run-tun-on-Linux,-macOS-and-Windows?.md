@@ -7,7 +7,7 @@ This feature is experimental
 ### Linux/macOS
 
 ```
-$ sudo brook vpn -l 127.0.0.1:1080 -s server_address:port -p password
+$ sudo brook tun -l 127.0.0.1:1080 -s server_address:port -p password
 ```
 
 Must exit it by `Ctrl+C`
@@ -18,7 +18,7 @@ Must exit it by `Ctrl+C`
 2. Run CMD as administrator
 3. Run brook
    ```
-   > brook vpn -l 127.0.0.1:1080 -s server_address:port -p password
+   > brook tun -l 127.0.0.1:1080 -s server_address:port -p password
    ```
 
 Must exit it by `Ctrl+C`
