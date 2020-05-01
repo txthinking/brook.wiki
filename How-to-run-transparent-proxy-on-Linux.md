@@ -51,13 +51,13 @@ iptables -t mangle -A PREROUTING -p udp -m socket -j MARK --set-mark 1
 iptables -t mangle -A PREROUTING -p udp -j TPROXY --tproxy-mark 0x1/0x1 --on-port 1080
 ```
 
+> Replace BROOK_SERVER_IP
+
 #### 5. Run brook
 
 ```
 brook tproxy -l :1080 -s server_address:port -p password
 ```
-
-> Replace BROOK_SERVER_IP
 
 ### On your computer
 
