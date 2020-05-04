@@ -8,11 +8,15 @@
     
     * White List URL
     * White CIDR List URL
+    
+    > If read failed, no error message, then will use hard-code white list data by [blackwhite](https://github.com/txthinking/blackwhite)
      
 * `Black List` will read:
     
     * Black List URL
     * Black CIDR List URL
+
+    > If read failed, no error message, then will use hard-code black list data by [blackwhite](https://github.com/txthinking/blackwhite)
 
 * `TCP-Only`
 
