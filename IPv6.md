@@ -7,8 +7,8 @@
 | $ brook dns | CLI | Yes | Yes |
 | $ brook tproxy | CLI | Yes | Unknown |
 | $ brook tun | CLI | Yes | No |
-| $ brook wsserver | CLI | Yes | No |
-| $ brook wsclient | CLI | Yes | No |
+| $ brook wsserver | CLI | Yes | Yes |
+| $ brook wsclient | CLI | Yes | Yes |
 | $ brook relay | CLI | Yes | Yes |
 | $ brook relays | CLI | Yes | Yes |
 | $ brook socks5 | CLI | Yes | Yes |
