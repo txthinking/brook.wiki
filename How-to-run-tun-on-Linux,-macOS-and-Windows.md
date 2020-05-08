@@ -20,11 +20,11 @@ When start
 
 1. Set system DNS server with listen address(127.0.0.1)
 2. Add routes:
-    
+    ```
     0.0.0.0/1 via tunGateway
     128.0.0.0/1 via tunGateway
     server_ip via defaultGateway
-
+    ```
 When stop
 
 1. Set system DNS server with original DNS
