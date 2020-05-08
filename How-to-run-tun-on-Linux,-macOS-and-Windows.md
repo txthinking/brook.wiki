@@ -18,7 +18,7 @@ brook tun -s server_address:port -p password -l 127.0.0.1:1080 --letBrookDoAllFo
 
 When start
 
-1. Set system DNS server with listen address(127.0.0.1)
+1. Set system DNS server with listen address
 2. Add routes:
     ```
     0.0.0.0/1 via tunGateway
