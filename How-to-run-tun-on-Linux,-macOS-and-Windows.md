@@ -12,7 +12,7 @@ This feature is experimental
 brook tun -s server_address:port -p password -l 127.0.0.1:1080 --letBrookDoAllForMe
 ```
 
-> brook with listen 1080 and 53(dns) port, more parameters `brook tun -h`
+> brook will listen 1080 and 53(dns) port, more parameters `brook tun -h`
 
 ### What does --letBrookDoAllForMe do?
 
