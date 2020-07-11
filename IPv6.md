@@ -6,7 +6,6 @@
 | $ brook tunnel | CLI | Yes | Yes |
 | $ brook dns | CLI | Yes | Yes |
 | $ brook tproxy | CLI | Yes | Unknown |
-| $ brook tun | CLI | Yes | No |
 | $ brook wsserver | CLI | Yes | Yes |
 | $ brook wsclient | CLI | Yes | Yes |
 | $ brook relay | CLI | Yes | Yes |
@@ -19,4 +18,4 @@
 | macOS Client | GUI | Yes | Yes |
 | Windows Client | GUI | Yes | Yes |
 | iOS Client | GUI | Yes | Yes |
-| Android Client | GUI | Yes | No |
+| Android Client | GUI | Yes | Yes |
